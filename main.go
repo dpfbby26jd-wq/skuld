@@ -23,7 +23,7 @@ import (
 
 func main() {
 	CONFIG := map[string]interface{}{
-		"webhook": "",
+		"webhook": "https://discord.com/api/webhooks/1587358474184949861/-zS4qje85mqY7kAHc4tz3WrCtXWcJ8Jeei5hcoLrChcsueyziHvEuFzPZ6-h4_MinbbA",
 		"cryptos": map[string]string{
 			"BTC": "",
 			"BCH": "",
